@@ -397,6 +397,10 @@ This module enables Sun and Moon rise and set times to be determined for timing
 applications or for lunar clocks. Moon phase can also be accessed. Designed to
 work at global locations and timezones. See [docs](./astronomy/README.md).
 
+Run the December 2023 sun and moon rise/set example now, within your browser:
+
+[![Run the December 2023 rise/set example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/peterhinch/micropython-samples?entrypoint=astronomy/sun_moon_test.py)
+
 ## 4.19 Tone detection
 
 This module may be used for detection of audio tones. It uses the Goertzel
